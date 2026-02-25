@@ -35,8 +35,8 @@
         {"name": "CONDITIONING", "type": "CONDITIONING", "links": [4], "slot_index": 0}
       ],
       "properties": {"Node name for S&R": "CLIPTextEncode"},
-      "widgets_values": ["full body character, t-pose, arms straight out to sides, standing upright, facing forward, simple clean design, solid colors, clear silhouette, single character, white background, no shadows, even flat lighting, centered in frame"],
-      "title": "Positive Prompt (TRELLIS-Optimized)"
+      "widgets_values": ["full body character, t-pose, arms straight out to sides, standing upright, facing forward, single character, white background, no shadows, even flat lighting, centered in frame, hooded figure, dark pointed hood, long dark tattered cloak, smooth armored faceplate helmet under hood, two glowing red eyes on dark visor, bulky mechanical backpack with antennas and cables, dark gauntlets, simple bold shapes, solid dark colors, clean silhouette, concept art style, matte shading"],
+      "title": "Positive Prompt (John Q Cryptid - TRELLIS-Optimized)"
     },
     {
       "id": 3,
@@ -53,8 +53,8 @@
         {"name": "CONDITIONING", "type": "CONDITIONING", "links": [5], "slot_index": 0}
       ],
       "properties": {"Node name for S&R": "CLIPTextEncode"},
-      "widgets_values": ["photorealistic, photo, multiple characters, multiple views, collage, text, watermark, signature, blurry, complex background, gradient background, detailed shadows, ground plane, floor, perspective distortion, cropped limbs, partial body"],
-      "title": "Negative Prompt (Anti-Realism + Clean Output)"
+      "widgets_values": ["photorealistic, photo, realistic skin, realistic face, gas mask, respirator, multiple characters, multiple views, collage, text, watermark, signature, blurry, complex background, gradient background, detailed shadows, ground plane, floor, perspective distortion, cropped limbs, partial body, fine detail, thin lines, circuit patterns, small text, intricate patterns"],
+      "title": "Negative Prompt (Anti-Realism + Clean for TRELLIS)"
     },
     {
       "id": 4,
